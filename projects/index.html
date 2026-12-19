@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Projects | Mifolo Yéo</title>
+<meta name="description" content="Projects by Mifolo Yéo: privacy-preserving fall detection, facial emotion recognition, traceable LLM agents, secure web and Android apps.">
+<meta property="og:title" content="Projects | Mifolo Yéo">
+<meta property="og:description" content="Projects by Mifolo Yéo: privacy-preserving fall detection, facial emotion recognition, traceable LLM agents, secure web and Android apps.">
+<meta property="og:image" content="https://www.mifoloyeo.site/images/Mifolo_Picture.jpeg">
+<meta property="og:image:alt" content="Portrait of Mifolo Yéo">
+<meta property="og:url" content="https://www.mifoloyeo.site/projects">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Mifolo Yéo">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#f4f2ec">
+<link rel="icon" href="../images/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../images/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="../images/apple-touch-icon.png">
+<script>try{if(localStorage.getItem('theme')==='dark')document.documentElement.dataset.theme='dark'}catch(e){}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Syne:wght@800&family=Inter+Tight:wght@500;600;700&family=JetBrains+Mono:wght@500;600;700&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<link rel="stylesheet" href="../style.css">
+<noscript><style>.ch,.rv,.hero-text>*,.photo{opacity:1!important;transform:none!important}.pair i{transform:none!important}</style></noscript>
+</head>
+<body>
+
+<div id="progress"></div>
+
+<header id="nav">
+  <div class="nav-left">
+    <button id="burger" aria-label="Open menu" aria-expanded="false" aria-controls="menu"><i class="fa-solid fa-bars"></i></button>
+    <a href="/" class="logo" aria-label="Mifolo, home"><span>M</span>ifolo<span>.</span></a>
+    <div class="social"><a href="https://linkedin.com/in/mifolo-yeo-87493a399" target="_blank" rel="noopener" aria-label="LinkedIn" title="LinkedIn"><i class="fa-brands fa-linkedin"></i></a><a href="https://github.com/mifolotech" target="_blank" rel="noopener" aria-label="GitHub" title="GitHub"><i class="fa-brands fa-github"></i></a><a href="https://huggingface.co/mifolotech" target="_blank" rel="noopener" aria-label="Hugging Face" title="Hugging Face"><svg class="hf" viewBox="0 0 24 24" aria-hidden="true"><path d="M1.4446 11.5059c0 1.1021.1673 2.1585.4847 3.1563-.0378-.0028-.0691-.0058-.1058-.0058-.4209 0-.8015.16-1.0704.4512-.3454.3737-.4984.8335-.4316 1.293a1.576 1.576 0 0 0 .2148.5978c-.2319.1864-.4018.4456-.4844.7578-.0646.2448-.131.7543.2149 1.2794a1.4552 1.4552 0 0 0-.0625.1055c-.208.3923-.2207.8372-.0371 1.25.2783.6258.9696 1.1175 2.3126 1.6467.8356.3292 1.5988.5411 1.6056.543 1.1046.2847 2.104.4277 2.969.4277 1.4173 0 2.4754-.3849 3.1525-1.1446 1.538.2651 2.791.1403 3.592.006.6773.7555 1.7332 1.1387 3.1467 1.1387.8649 0 1.8643-.143 2.969-.4278.0068-.0019.77-.2138 1.6056-.543 1.343-.5292 2.0343-1.0208 2.3126-1.6466.1836-.4129.171-.8577-.037-1.25a1.4685 1.4685 0 0 0-.0626-.1056c.346-.525.2795-1.0346.2149-1.2793-.0826-.3122-.2525-.5714-.4844-.7579.11-.1816.1831-.3788.2148-.5977.0669-.4595-.0862-.9193-.4316-1.293-.2688-.2913-.6495-.4513-1.0704-.4513-.0209 0-.0376.0008-.0588.0018.3162-.9966.4846-2.0518.4846-3.1523 0-5.807-4.7362-10.5144-10.5789-10.5144-5.8426 0-10.5788 4.7073-10.5788 10.5144Zm10.5788-9.4831c5.2727 0 9.5476 4.246 9.5476 9.483a9.4201 9.4201 0 0 1-.2696 2.2365c-.0039-.0047-.0079-.011-.0117-.0156-.274-.3255-.6679-.5059-1.1075-.5059-.352 0-.714.1155-1.0763.3438-.2403.1517-.5058.422-.7793.7598-.2534-.3492-.608-.5832-1.0137-.6465a1.5174 1.5174 0 0 0-.2344-.0176c-.9263 0-1.4828.7993-1.6935 1.5177-.1046.2426-.6065 1.3482-1.3614 2.0978-1.1681 1.1601-1.4458 2.3534-.8396 3.6382-.843.1029-1.5836.0927-2.365-.006.5906-1.212.3626-2.4388-.8426-3.6322-.755-.7496-1.2568-1.8552-1.3614-2.0978-.2107-.7184-.7673-1.5177-1.6935-1.5177-.078 0-.1568.0054-.2344.0176-.4057.0633-.7604.2973-1.0137.6465-.2735-.3379-.539-.6081-.7794-.7598-.3622-.2283-.7243-.3438-1.0762-.3438-.4266 0-.8094.171-1.0821.4786a9.4208 9.4208 0 0 1-.2598-2.1936c0-5.237 4.2749-9.483 9.5475-9.483zM8.6443 7.0036c-.4838.0043-.9503.2667-1.1934.7227-.3536.6633-.1006 1.4873.5645 1.84.351.1862.4883-.5261.836-.6485.3107-.1095.841.399 1.0078.086.3536-.6634.1025-1.4874-.5625-1.84a1.3659 1.3659 0 0 0-.6524-.1602Zm6.8403 0c-.2199-.002-.4426.05-.6504.1602-.665.3526-.9181 1.1766-.5645 1.84.1669.313.6971-.1955 1.0079-.086.3476.1224.4867.8347.838.6485.6649-.3527.916-1.1767.5624-1.84-.243-.456-.7096-.7184-1.1934-.7227Zm-9.7565 1.418a.8768.8768 0 0 0-.877.877c0 .4846.3925.877.877.877a.8768.8768 0 0 0 .877-.877.8768.8768 0 0 0-.877-.877zm12.6434 0c-.4845 0-.879.3925-.879.877 0 .4846.3945.877.879.877a.8768.8768 0 0 0 .877-.877.8768.8768 0 0 0-.877-.877zM8.7927 11.459c-.179-.003-.2793.1107-.2793.416 0 .8097.3874 2.125 1.4279 2.924.207-.7123 1.3453-1.2832 1.5079-1.2012.2315.1167.2191.4417.6074.7266.3884-.285.374-.6098.6056-.7266.1627-.082 1.3009.4889 1.5079 1.2012 1.0404-.799 1.4278-2.1144 1.4278-2.924 0-1.2212-1.583.6402-3.5413.6485-1.4686-.0061-2.7266-1.0558-3.2639-1.0645zM4.312 14.4768c.5792.365 1.6964 2.2751 2.1056 3.0177.1371.2488.371.3536.582.3536.4188 0 .7465-.4138.0391-.9395-1.0636-.791-.6914-2.0846-.1836-2.1642a.4302.4302 0 0 1 .0664-.004c.4616 0 .666.7892.666.7892s.5959 1.4898 1.6213 2.508c.942.9356 1.062 1.703.4961 2.6661-.0164-.004-.0159.0236-.1484.2149-.1853.2673-.4322.4688-.7188.6152-.5062.2269-1.1397.2696-1.7833.2696-1.037 0-2.1017-.1824-2.6975-.336-.0293-.0075-3.6505-.9567-3.1916-1.8224.0771-.1454.2033-.2031.3633-.2031.6463 0 1.823.9551 2.3283.9551.113 0 .196-.0865.2285-.2031.2249-.8045-3.2787-1.0522-2.9846-2.1642.0519-.1967.193-.2757.3907-.2754.854 0 2.7704 1.4923 3.172 1.4923.0307 0 .0525-.0085.0645-.0274.2012-.3227.1096-.5865-1.3087-1.4395-1.4182-.8533-2.4315-1.329-1.8653-1.9416.0651-.0707.1574-.1015.2695-.1015.8611.0002 2.8948 1.84 2.8948 1.84s.5487.5683.8809.5683c.0762 0 .1416-.0315.1855-.1054.2355-.3946-2.1858-2.2183-2.3224-2.971-.0926-.51.0641-.7676.3555-.7676-.0006.008.1701-.0285.4942.1759zm16.2257.5918c-.1366.7526-2.5579 2.5764-2.3224 2.9709.044.074.1092.1055.1855.1055.3321 0 .881-.5684.881-.5684s2.0336-1.8397 2.8947-1.84c.1121 0 .2044.0308.2695.1016.5662.6125-.447 1.0882-1.8653 1.9415-1.4183.853-1.51 1.1168-1.3087 1.4396.012.0188.0337.0273.0644.0273.4016 0 2.3181-1.4923 3.1721-1.4923.1977-.0002.3388.0787.3907.2754.294 1.112-3.2095 1.3597-2.9846 2.1642.0325.1166.1156.2032.2285.2032.5054 0 1.682-.9552 2.3283-.9552.16 0 .2862.0577.3633.2032.459.8656-3.1623 1.8149-3.1916 1.8224-.5958.1535-1.6605.336-2.6975.336-.6351 0-1.261-.0409-1.7638-.2599-.2949-.1472-.5488-.3516-.7383-.625-.0411-.0682-.1026-.1476-.1426-.205-.5726-.9679-.455-1.7371.4903-2.676 1.0254-1.0182 1.6212-2.508 1.6212-2.508s.2044-.7891.666-.7891a.4318.4318 0 0 1 .0665.0039c.5078.0796.88 1.3732-.1836 2.1642-.7074.5257-.3797.9395.039.9395.211 0 .445-.1047.5821-.3535.4092-.7426 1.5264-2.6527 2.1056-3.0178.5588-.3524.99-.1816.8497.5918z"/></svg></a></div>
+  </div>
+  <nav aria-label="Main">
+    <ul id="menu">
+      <li class="m-only"><a href="/">Home</a></li>
+      <li><a href="/about">About</a></li>
+      <li><a href="/projects" class="active" aria-current="page">Projects</a></li>
+      <li><a href="/leadership">Leadership</a></li>
+      <li class="m-only"><a href="/lets-talk">Let's talk</a></li>
+      <li class="cv"><a href="../images/CV_Mifolo_YEO.pdf" download="Mifolo_Yeo_Resume.pdf" type="application/pdf">Download Resume</a></li>
+      <li class="m-only social"><a href="https://linkedin.com/in/mifolo-yeo-87493a399" target="_blank" rel="noopener" aria-label="LinkedIn" title="LinkedIn"><i class="fa-brands fa-linkedin"></i></a><a href="https://github.com/mifolotech" target="_blank" rel="noopener" aria-label="GitHub" title="GitHub"><i class="fa-brands fa-github"></i></a><a href="https://huggingface.co/mifolotech" target="_blank" rel="noopener" aria-label="Hugging Face" title="Hugging Face"><svg class="hf" viewBox="0 0 24 24" aria-hidden="true"><path d="M1.4446 11.5059c0 1.1021.1673 2.1585.4847 3.1563-.0378-.0028-.0691-.0058-.1058-.0058-.4209 0-.8015.16-1.0704.4512-.3454.3737-.4984.8335-.4316 1.293a1.576 1.576 0 0 0 .2148.5978c-.2319.1864-.4018.4456-.4844.7578-.0646.2448-.131.7543.2149 1.2794a1.4552 1.4552 0 0 0-.0625.1055c-.208.3923-.2207.8372-.0371 1.25.2783.6258.9696 1.1175 2.3126 1.6467.8356.3292 1.5988.5411 1.6056.543 1.1046.2847 2.104.4277 2.969.4277 1.4173 0 2.4754-.3849 3.1525-1.1446 1.538.2651 2.791.1403 3.592.006.6773.7555 1.7332 1.1387 3.1467 1.1387.8649 0 1.8643-.143 2.969-.4278.0068-.0019.77-.2138 1.6056-.543 1.343-.5292 2.0343-1.0208 2.3126-1.6466.1836-.4129.171-.8577-.037-1.25a1.4685 1.4685 0 0 0-.0626-.1056c.346-.525.2795-1.0346.2149-1.2793-.0826-.3122-.2525-.5714-.4844-.7579.11-.1816.1831-.3788.2148-.5977.0669-.4595-.0862-.9193-.4316-1.293-.2688-.2913-.6495-.4513-1.0704-.4513-.0209 0-.0376.0008-.0588.0018.3162-.9966.4846-2.0518.4846-3.1523 0-5.807-4.7362-10.5144-10.5789-10.5144-5.8426 0-10.5788 4.7073-10.5788 10.5144Zm10.5788-9.4831c5.2727 0 9.5476 4.246 9.5476 9.483a9.4201 9.4201 0 0 1-.2696 2.2365c-.0039-.0047-.0079-.011-.0117-.0156-.274-.3255-.6679-.5059-1.1075-.5059-.352 0-.714.1155-1.0763.3438-.2403.1517-.5058.422-.7793.7598-.2534-.3492-.608-.5832-1.0137-.6465a1.5174 1.5174 0 0 0-.2344-.0176c-.9263 0-1.4828.7993-1.6935 1.5177-.1046.2426-.6065 1.3482-1.3614 2.0978-1.1681 1.1601-1.4458 2.3534-.8396 3.6382-.843.1029-1.5836.0927-2.365-.006.5906-1.212.3626-2.4388-.8426-3.6322-.755-.7496-1.2568-1.8552-1.3614-2.0978-.2107-.7184-.7673-1.5177-1.6935-1.5177-.078 0-.1568.0054-.2344.0176-.4057.0633-.7604.2973-1.0137.6465-.2735-.3379-.539-.6081-.7794-.7598-.3622-.2283-.7243-.3438-1.0762-.3438-.4266 0-.8094.171-1.0821.4786a9.4208 9.4208 0 0 1-.2598-2.1936c0-5.237 4.2749-9.483 9.5475-9.483zM8.6443 7.0036c-.4838.0043-.9503.2667-1.1934.7227-.3536.6633-.1006 1.4873.5645 1.84.351.1862.4883-.5261.836-.6485.3107-.1095.841.399 1.0078.086.3536-.6634.1025-1.4874-.5625-1.84a1.3659 1.3659 0 0 0-.6524-.1602Zm6.8403 0c-.2199-.002-.4426.05-.6504.1602-.665.3526-.9181 1.1766-.5645 1.84.1669.313.6971-.1955 1.0079-.086.3476.1224.4867.8347.838.6485.6649-.3527.916-1.1767.5624-1.84-.243-.456-.7096-.7184-1.1934-.7227Zm-9.7565 1.418a.8768.8768 0 0 0-.877.877c0 .4846.3925.877.877.877a.8768.8768 0 0 0 .877-.877.8768.8768 0 0 0-.877-.877zm12.6434 0c-.4845 0-.879.3925-.879.877 0 .4846.3945.877.879.877a.8768.8768 0 0 0 .877-.877.8768.8768 0 0 0-.877-.877zM8.7927 11.459c-.179-.003-.2793.1107-.2793.416 0 .8097.3874 2.125 1.4279 2.924.207-.7123 1.3453-1.2832 1.5079-1.2012.2315.1167.2191.4417.6074.7266.3884-.285.374-.6098.6056-.7266.1627-.082 1.3009.4889 1.5079 1.2012 1.0404-.799 1.4278-2.1144 1.4278-2.924 0-1.2212-1.583.6402-3.5413.6485-1.4686-.0061-2.7266-1.0558-3.2639-1.0645zM4.312 14.4768c.5792.365 1.6964 2.2751 2.1056 3.0177.1371.2488.371.3536.582.3536.4188 0 .7465-.4138.0391-.9395-1.0636-.791-.6914-2.0846-.1836-2.1642a.4302.4302 0 0 1 .0664-.004c.4616 0 .666.7892.666.7892s.5959 1.4898 1.6213 2.508c.942.9356 1.062 1.703.4961 2.6661-.0164-.004-.0159.0236-.1484.2149-.1853.2673-.4322.4688-.7188.6152-.5062.2269-1.1397.2696-1.7833.2696-1.037 0-2.1017-.1824-2.6975-.336-.0293-.0075-3.6505-.9567-3.1916-1.8224.0771-.1454.2033-.2031.3633-.2031.6463 0 1.823.9551 2.3283.9551.113 0 .196-.0865.2285-.2031.2249-.8045-3.2787-1.0522-2.9846-2.1642.0519-.1967.193-.2757.3907-.2754.854 0 2.7704 1.4923 3.172 1.4923.0307 0 .0525-.0085.0645-.0274.2012-.3227.1096-.5865-1.3087-1.4395-1.4182-.8533-2.4315-1.329-1.8653-1.9416.0651-.0707.1574-.1015.2695-.1015.8611.0002 2.8948 1.84 2.8948 1.84s.5487.5683.8809.5683c.0762 0 .1416-.0315.1855-.1054.2355-.3946-2.1858-2.2183-2.3224-2.971-.0926-.51.0641-.7676.3555-.7676-.0006.008.1701-.0285.4942.1759zm16.2257.5918c-.1366.7526-2.5579 2.5764-2.3224 2.9709.044.074.1092.1055.1855.1055.3321 0 .881-.5684.881-.5684s2.0336-1.8397 2.8947-1.84c.1121 0 .2044.0308.2695.1016.5662.6125-.447 1.0882-1.8653 1.9415-1.4183.853-1.51 1.1168-1.3087 1.4396.012.0188.0337.0273.0644.0273.4016 0 2.3181-1.4923 3.1721-1.4923.1977-.0002.3388.0787.3907.2754.294 1.112-3.2095 1.3597-2.9846 2.1642.0325.1166.1156.2032.2285.2032.5054 0 1.682-.9552 2.3283-.9552.16 0 .2862.0577.3633.2032.459.8656-3.1623 1.8149-3.1916 1.8224-.5958.1535-1.6605.336-2.6975.336-.6351 0-1.261-.0409-1.7638-.2599-.2949-.1472-.5488-.3516-.7383-.625-.0411-.0682-.1026-.1476-.1426-.205-.5726-.9679-.455-1.7371.4903-2.676 1.0254-1.0182 1.6212-2.508 1.6212-2.508s.2044-.7891.666-.7891a.4318.4318 0 0 1 .0665.0039c.5078.0796.88 1.3732-.1836 2.1642-.7074.5257-.3797.9395.039.9395.211 0 .445-.1047.5821-.3535.4092-.7426 1.5264-2.6527 2.1056-3.0178.5588-.3524.99-.1816.8497.5918z"/></svg></a></li>
+    </ul>
+    <a href="/lets-talk" class="nav-cta">Let's talk <span class="arr">↗</span></a>
+    <button id="theme" type="button" aria-label="Switch to dark mode"><i class="fa-solid fa-moon"></i></button>
+  </nav>
+</header>
+
+<main>
+<!-- PROJECTS -->
+<section id="projects" class="sec page">
+  <div class="wrap">
+    <p class="eyebrow rv"><span class="n">02</span><span class="rule"></span>Projects</p>
+    <h1 class="t rv">Selected <em>projects</em></h1>
+    <p class="quote rv">Research interests: machine learning, deep learning and computer vision, with one thread running through them — AI people can trust. Models that keep sensitive data where it was captured, results reported with their limits, and AI agents whose every claim can be traced back to a source.</p>
+
+    <div class="group-head first rv"><span class="idx">2.1</span><h3>AI &amp; machine learning</h3><p>The work closest to what I want to do next. Each case study states who built it, what it achieved and where its limits are.</p></div>
+
+    <div class="work-grid">
+      <!-- 01 FALL DETECTION -->
+      <article class="work-card t-blush rv" id="fall-detection">
+        <div class="wc-top"><span class="wc-n">01</span><a href="/work/fall-detection" class="link">Case study <span class="arr">↗</span></a></div>
+        <a href="/work/fall-detection" class="wc-art" tabindex="-1" aria-hidden="true">
+          <svg class="art-fall" viewBox="0 0 280 210">
+            <line class="ground" x1="18" y1="180" x2="262" y2="180"/>
+            <line class="axis" x1="110" y1="180" x2="110" y2="34"/>
+            <g class="fig">
+              <path d="M110 67.5L92 70.5L84.5 97.5L83 124.5M110 67.5L128 70.5L135.5 97.5L137 124.5M92 70.5L98.75 115.5L121.25 115.5L128 70.5M98.75 115.5L98 147L98 180M121.25 115.5L122 147L122 180"/>
+              <line class="spine" x1="110" y1="69" x2="110" y2="115.5"/>
+              <circle cx="110" cy="51" r="9"/>
+            </g>
+            <text class="t0" x="270" y="30" text-anchor="end">torso 0° · monitoring</text>
+            <text class="t1" x="270" y="30" text-anchor="end">torso 72° · fall detected</text>
+          </svg>
+          <span class="art-tag">On-device · 0 frames sent</span>
+        </a>
+        <div class="wc-body">
+          <p class="wc-cat">Privacy-preserving computer vision</p>
+          <h4><a href="/work/fall-detection">Fall detection</a></h4>
+          <p class="wc-desc">A real-time fall detector for elderly people in smart homes that runs entirely on the device, so no camera image ever leaves the home.</p>
+          <div class="wc-foot">
+            <div><p class="wc-stack">Python · MediaPipe · OpenCV</p><p class="wc-res">33 body landmarks per frame, CPU only, nothing sent off the device</p></div>
+            <div class="wc-links"><a href="https://github.com/mifolotech/fall-detection" target="_blank" rel="noopener" class="link">GitHub <span class="arr">↗</span></a></div>
+          </div>
+        </div>
+      </article>
+
+      <!-- 02 FER2013 -->
+      <article class="work-card t-stone rv" id="fer2013">
+        <div class="wc-top"><span class="wc-n">02</span><a href="/work/fer2013" class="link">Case study <span class="arr">↗</span></a></div>
+        <a href="/work/fer2013" class="wc-art" tabindex="-1" aria-hidden="true">
+          <span class="art-photo"><img src="../images/projects/fer2013-predictions.jpg" alt="" loading="lazy" width="1400" height="580"></span>
+          <span class="art-tag">test acc 0.693</span>
+        </a>
+        <div class="wc-body">
+          <p class="wc-cat">Deep learning · transfer learning</p>
+          <h4><a href="/work/fer2013">FER2013 emotions</a></h4>
+          <p class="wc-desc">Seven emotions from 48×48 grayscale faces, on a benchmark known for noisy labels and strong class imbalance.</p>
+          <div class="wc-foot">
+            <div><p class="wc-stack">TensorFlow · Keras · ResNet50V2</p><p class="wc-res">69.34% accuracy on 7,178 official test images</p></div>
+            <div class="wc-links">
+              <a href="https://colab.research.google.com/github/mifolotech/fer2013-emotion-recognition/blob/main/FER2013_Emotion_Recognition.ipynb" target="_blank" rel="noopener" class="link">Colab <span class="arr">↗</span></a>
+              <a href="https://github.com/mifolotech/fer2013-emotion-recognition" target="_blank" rel="noopener" class="link">GitHub <span class="arr">↗</span></a>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- 03 RAF-DB -->
+      <article class="work-card t-sand rv" id="rafdb">
+        <div class="wc-top"><span class="wc-n">03</span><a href="/work/rafdb" class="link">Case study <span class="arr">↗</span></a></div>
+        <a href="/work/rafdb" class="wc-art" tabindex="-1" aria-hidden="true">
+          <span class="art-bars">
+            <span><i style="--v:.931"></i><i class="g" style="--v:.886"></i><small>Hap</small></span>
+            <span><i style="--v:.841"></i><i class="g" style="--v:.807"></i><small>Sur</small></span>
+            <span><i style="--v:.811"></i><i class="g" style="--v:.649"></i><small>Neu</small></span>
+            <span><i style="--v:.807"></i><i class="g" style="--v:.582"></i><small>Sad</small></span>
+            <span><i style="--v:.746"></i><i class="g" style="--v:.610"></i><small>Ang</small></span>
+            <span><i style="--v:.658"></i><i class="g" style="--v:.537"></i><small>Fea</small></span>
+            <span><i style="--v:.561"></i><i class="g" style="--v:.620"></i><small>Dis</small></span>
+          </span>
+          <span class="art-tag">F1 per emotion</span>
+        </a>
+        <div class="wc-body">
+          <p class="wc-cat">Computer vision in the wild</p>
+          <h4><a href="/work/rafdb">RAF-DB emotions</a></h4>
+          <p class="wc-desc">The same seven emotions on real-world colour photos: all ages, head poses, lighting, glasses and hands in front of the face.</p>
+          <div class="wc-foot">
+            <div><p class="wc-stack">PyTorch · timm · EfficientNet-B2</p><p class="wc-res">83.95% accuracy on 3,065 official test images</p></div>
+            <div class="wc-links">
+              <a href="https://colab.research.google.com/github/mifolotech/rafdb-emotion-recognition/blob/main/RAFDB_Emotion_Recognition.ipynb" target="_blank" rel="noopener" class="link">Colab <span class="arr">↗</span></a>
+              <a href="https://github.com/mifolotech/rafdb-emotion-recognition" target="_blank" rel="noopener" class="link">GitHub <span class="arr">↗</span></a>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- 04 TRACEWATCH -->
+      <article class="work-card t-sage rv" id="tracewatch">
+        <div class="wc-top"><span class="wc-n">04</span><a href="/work/tracewatch" class="link">Case study <span class="arr">↗</span></a></div>
+        <a href="/work/tracewatch" class="wc-art" tabindex="-1" aria-hidden="true">
+          <span class="art-flow"><b>Source</b><i></i><b class="on">LLM claim</b><i></i><b>Quote ✓</b></span>
+          <span class="art-tag">144 / 146 quotes verified</span>
+        </a>
+        <div class="wc-body">
+          <p class="wc-cat">Trustworthy AI · LLM agents</p>
+          <h4><a href="/work/tracewatch">TraceWatch</a></h4>
+          <p class="wc-desc">An AI watch system that shows its evidence: every claim the LLM extracts must quote its source word for word, or it is rejected.</p>
+          <div class="wc-foot">
+            <div><p class="wc-stack">Python · Gemini · Streamlit · SQLite</p><p class="wc-res">1,337 real documents analysed, team of 4 that I led</p></div>
+            <div class="wc-links"><a href="https://github.com/mifolotech/tracewatch" target="_blank" rel="noopener" class="link">GitHub <span class="arr">↗</span></a></div>
+          </div>
+        </div>
+      </article>
+    </div>
+
+    <div class="group-head rv"><span class="idx">2.2</span><h3>Software development</h3><p>I am finishing a degree in software engineering, so I also build complete applications, from the data model to the screen.</p></div>
+
+    <div class="work-grid">
+      <!-- 05 INCIDENT DESK (private app: the link leads to its sign-in page) -->
+      <article class="work-card t-ink rv" id="incident-desk">
+        <div class="wc-top"><span class="wc-n">05</span><a href="/work/incident-desk" class="link">Case study <span class="arr">↗</span></a></div>
+        <a href="/work/incident-desk" class="wc-art" tabindex="-1" aria-hidden="true">
+          <span class="art-roles">
+            <span>Reporter <b>own</b></span>
+            <span>Analyst <b>assigned</b></span>
+            <span>Admin <b>all</b></span>
+          </span>
+          <span class="art-tag red"><i class="fa-solid fa-lock"></i> Restricted access</span>
+        </a>
+        <div class="wc-body">
+          <p class="wc-cat">Application security</p>
+          <h4><a href="/work/incident-desk">Incident Desk</a></h4>
+          <p class="wc-desc">A secure incident-management app where each person sees and does only what their role allows. Live, with accounts created by the administrator.</p>
+          <div class="wc-foot">
+            <div><p class="wc-stack">Django · PostgreSQL · Vercel</p><p class="wc-res">3 roles enforced server-side, 152 automated tests</p></div>
+            <div class="wc-links"><a href="https://incident.mifoloyeo.site/incidents/" target="_blank" rel="noopener noreferrer" class="link">Open app <span class="arr">↗</span></a></div>
+          </div>
+        </div>
+      </article>
+
+      <!-- 06 CLASSROOM MANAGER -->
+      <article class="work-card t-blush rv" id="classroom-manager">
+        <div class="wc-top"><span class="wc-n">06</span><a href="/work/classroom-manager" class="link">Case study <span class="arr">↗</span></a></div>
+        <a href="/work/classroom-manager" class="wc-art" tabindex="-1" aria-hidden="true">
+          <span class="art-phones">
+            <img src="../images/projects/classroom-role.jpg" alt="" loading="lazy" width="480" height="1067">
+            <img src="../images/projects/classroom-teacher.jpg" alt="" loading="lazy" width="480" height="1067">
+          </span>
+        </a>
+        <div class="wc-body">
+          <p class="wc-cat">Native Android</p>
+          <h4><a href="/work/classroom-manager">Classroom Manager</a></h4>
+          <p class="wc-desc">One offline app for a teacher and their students to manage a class, call a classmate and exchange messages with attachments.</p>
+          <div class="wc-foot">
+            <div><p class="wc-stack">Java · Material 3 · Room</p><p class="wc-res">Tested by hand on a real phone, Android 7.0 and later</p></div>
+            <div class="wc-links"><a href="https://github.com/mifolotech/classroom-manager-android" target="_blank" rel="noopener" class="link">GitHub <span class="arr">↗</span></a></div>
+          </div>
+        </div>
+      </article>
+    </div>
+
+    <div class="group-head rv"><span class="idx">2.3</span><h3>Internship &amp; program work</h3><p>Built inside an organisation or a program, so the code is not public.</p></div>
+
+    <div class="rows">
+      <article class="row-item rv">
+        <div><h3>Loan default risk prediction</h3><ul class="labels sm"><li class="key">UTokyo AI &amp; Data Science program</li><li>Program competition</li></ul></div>
+        <p>A credit-scoring model blending LightGBM and CatBoost, trained on 171K loan applications with careful cross-validation to catch overfitting. <strong>Result:</strong> 0.767 cross-validated ROC-AUC and 0.7695 on the public leaderboard.</p>
+        <span class="stack"><b>LightGBM</b><b>CatBoost</b><b>Pandas</b></span>
+      </article>
+      <article class="row-item rv">
+        <div><h3>Whistleblowing system re-engineering</h3><ul class="labels sm"><li class="key">Internship, NSIA Banque</li><li>Internal, not public</li></ul></div>
+        <p>After the bank's portal failed, I rebuilt it as a 29-node conditional-branching intake form with a rule-based routing engine in Power Automate, so every alert is classified and sent to the right people automatically.</p>
+        <span class="stack"><b>Power Automate</b><b>Process design</b></span>
+      </article>
+      <article class="row-item rv">
+        <div><h3>Proactive infrastructure monitoring</h3><ul class="labels sm"><li class="key">Internship, NSIA Banque</li><li>Internal, not public</li></ul></div>
+        <p>AI-powered n8n and JobScheduler workflows that analyze server logs and metrics (disk, memory, CPU, DNS), detect anomalies automatically and send email alerts, so problems are handled before they reach clients.</p>
+        <span class="stack"><b>n8n</b><b>JobScheduler</b><b>Log parsing</b></span>
+      </article>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <div class="foot-social"><a href="https://github.com/mifolotech" target="_blank" rel="noopener" aria-label="GitHub" title="GitHub"><i class="fa-brands fa-github"></i></a><a href="https://linkedin.com/in/mifolo-yeo-87493a399" target="_blank" rel="noopener" aria-label="LinkedIn" title="LinkedIn"><i class="fa-brands fa-linkedin"></i></a><a href="https://huggingface.co/mifolotech" target="_blank" rel="noopener" aria-label="Hugging Face" title="Hugging Face"><svg class="hf" viewBox="0 0 24 24" aria-hidden="true"><path d="M1.4446 11.5059c0 1.1021.1673 2.1585.4847 3.1563-.0378-.0028-.0691-.0058-.1058-.0058-.4209 0-.8015.16-1.0704.4512-.3454.3737-.4984.8335-.4316 1.293a1.576 1.576 0 0 0 .2148.5978c-.2319.1864-.4018.4456-.4844.7578-.0646.2448-.131.7543.2149 1.2794a1.4552 1.4552 0 0 0-.0625.1055c-.208.3923-.2207.8372-.0371 1.25.2783.6258.9696 1.1175 2.3126 1.6467.8356.3292 1.5988.5411 1.6056.543 1.1046.2847 2.104.4277 2.969.4277 1.4173 0 2.4754-.3849 3.1525-1.1446 1.538.2651 2.791.1403 3.592.006.6773.7555 1.7332 1.1387 3.1467 1.1387.8649 0 1.8643-.143 2.969-.4278.0068-.0019.77-.2138 1.6056-.543 1.343-.5292 2.0343-1.0208 2.3126-1.6466.1836-.4129.171-.8577-.037-1.25a1.4685 1.4685 0 0 0-.0626-.1056c.346-.525.2795-1.0346.2149-1.2793-.0826-.3122-.2525-.5714-.4844-.7579.11-.1816.1831-.3788.2148-.5977.0669-.4595-.0862-.9193-.4316-1.293-.2688-.2913-.6495-.4513-1.0704-.4513-.0209 0-.0376.0008-.0588.0018.3162-.9966.4846-2.0518.4846-3.1523 0-5.807-4.7362-10.5144-10.5789-10.5144-5.8426 0-10.5788 4.7073-10.5788 10.5144Zm10.5788-9.4831c5.2727 0 9.5476 4.246 9.5476 9.483a9.4201 9.4201 0 0 1-.2696 2.2365c-.0039-.0047-.0079-.011-.0117-.0156-.274-.3255-.6679-.5059-1.1075-.5059-.352 0-.714.1155-1.0763.3438-.2403.1517-.5058.422-.7793.7598-.2534-.3492-.608-.5832-1.0137-.6465a1.5174 1.5174 0 0 0-.2344-.0176c-.9263 0-1.4828.7993-1.6935 1.5177-.1046.2426-.6065 1.3482-1.3614 2.0978-1.1681 1.1601-1.4458 2.3534-.8396 3.6382-.843.1029-1.5836.0927-2.365-.006.5906-1.212.3626-2.4388-.8426-3.6322-.755-.7496-1.2568-1.8552-1.3614-2.0978-.2107-.7184-.7673-1.5177-1.6935-1.5177-.078 0-.1568.0054-.2344.0176-.4057.0633-.7604.2973-1.0137.6465-.2735-.3379-.539-.6081-.7794-.7598-.3622-.2283-.7243-.3438-1.0762-.3438-.4266 0-.8094.171-1.0821.4786a9.4208 9.4208 0 0 1-.2598-2.1936c0-5.237 4.2749-9.483 9.5475-9.483zM8.6443 7.0036c-.4838.0043-.9503.2667-1.1934.7227-.3536.6633-.1006 1.4873.5645 1.84.351.1862.4883-.5261.836-.6485.3107-.1095.841.399 1.0078.086.3536-.6634.1025-1.4874-.5625-1.84a1.3659 1.3659 0 0 0-.6524-.1602Zm6.8403 0c-.2199-.002-.4426.05-.6504.1602-.665.3526-.9181 1.1766-.5645 1.84.1669.313.6971-.1955 1.0079-.086.3476.1224.4867.8347.838.6485.6649-.3527.916-1.1767.5624-1.84-.243-.456-.7096-.7184-1.1934-.7227Zm-9.7565 1.418a.8768.8768 0 0 0-.877.877c0 .4846.3925.877.877.877a.8768.8768 0 0 0 .877-.877.8768.8768 0 0 0-.877-.877zm12.6434 0c-.4845 0-.879.3925-.879.877 0 .4846.3945.877.879.877a.8768.8768 0 0 0 .877-.877.8768.8768 0 0 0-.877-.877zM8.7927 11.459c-.179-.003-.2793.1107-.2793.416 0 .8097.3874 2.125 1.4279 2.924.207-.7123 1.3453-1.2832 1.5079-1.2012.2315.1167.2191.4417.6074.7266.3884-.285.374-.6098.6056-.7266.1627-.082 1.3009.4889 1.5079 1.2012 1.0404-.799 1.4278-2.1144 1.4278-2.924 0-1.2212-1.583.6402-3.5413.6485-1.4686-.0061-2.7266-1.0558-3.2639-1.0645zM4.312 14.4768c.5792.365 1.6964 2.2751 2.1056 3.0177.1371.2488.371.3536.582.3536.4188 0 .7465-.4138.0391-.9395-1.0636-.791-.6914-2.0846-.1836-2.1642a.4302.4302 0 0 1 .0664-.004c.4616 0 .666.7892.666.7892s.5959 1.4898 1.6213 2.508c.942.9356 1.062 1.703.4961 2.6661-.0164-.004-.0159.0236-.1484.2149-.1853.2673-.4322.4688-.7188.6152-.5062.2269-1.1397.2696-1.7833.2696-1.037 0-2.1017-.1824-2.6975-.336-.0293-.0075-3.6505-.9567-3.1916-1.8224.0771-.1454.2033-.2031.3633-.2031.6463 0 1.823.9551 2.3283.9551.113 0 .196-.0865.2285-.2031.2249-.8045-3.2787-1.0522-2.9846-2.1642.0519-.1967.193-.2757.3907-.2754.854 0 2.7704 1.4923 3.172 1.4923.0307 0 .0525-.0085.0645-.0274.2012-.3227.1096-.5865-1.3087-1.4395-1.4182-.8533-2.4315-1.329-1.8653-1.9416.0651-.0707.1574-.1015.2695-.1015.8611.0002 2.8948 1.84 2.8948 1.84s.5487.5683.8809.5683c.0762 0 .1416-.0315.1855-.1054.2355-.3946-2.1858-2.2183-2.3224-2.971-.0926-.51.0641-.7676.3555-.7676-.0006.008.1701-.0285.4942.1759zm16.2257.5918c-.1366.7526-2.5579 2.5764-2.3224 2.9709.044.074.1092.1055.1855.1055.3321 0 .881-.5684.881-.5684s2.0336-1.8397 2.8947-1.84c.1121 0 .2044.0308.2695.1016.5662.6125-.447 1.0882-1.8653 1.9415-1.4183.853-1.51 1.1168-1.3087 1.4396.012.0188.0337.0273.0644.0273.4016 0 2.3181-1.4923 3.1721-1.4923.1977-.0002.3388.0787.3907.2754.294 1.112-3.2095 1.3597-2.9846 2.1642.0325.1166.1156.2032.2285.2032.5054 0 1.682-.9552 2.3283-.9552.16 0 .2862.0577.3633.2032.459.8656-3.1623 1.8149-3.1916 1.8224-.5958.1535-1.6605.336-2.6975.336-.6351 0-1.261-.0409-1.7638-.2599-.2949-.1472-.5488-.3516-.7383-.625-.0411-.0682-.1026-.1476-.1426-.205-.5726-.9679-.455-1.7371.4903-2.676 1.0254-1.0182 1.6212-2.508 1.6212-2.508s.2044-.7891.666-.7891a.4318.4318 0 0 1 .0665.0039c.5078.0796.88 1.3732-.1836 2.1642-.7074.5257-.3797.9395.039.9395.211 0 .445-.1047.5821-.3535.4092-.7426 1.5264-2.6527 2.1056-3.0178.5588-.3524.99-.1816.8497.5918z"/></svg></a><a href="https://www.kaggle.com/mifolotech" target="_blank" rel="noopener" aria-label="Kaggle" title="Kaggle"><i class="fa-brands fa-kaggle"></i></a><a href="/lets-talk" aria-label="Contact" title="Contact"><i class="fa-solid fa-envelope"></i></a></div>
+    <p>© 2026 Mifolo Yéo. All rights reserved.</p>
+  </div>
+</footer>
+
+<script src="../site.js"></script>
+</body>
+</html>

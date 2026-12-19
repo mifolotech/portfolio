@@ -1,29 +1,4 @@
-/* Shared script for the case study pages (work/*.html) */
-const $=(s,c=document)=>c.querySelector(s), $$=(s,c=document)=>[...c.querySelectorAll(s)];
-const rm=matchMedia('(prefers-reduced-motion: reduce)').matches;
-
-/* NAV, PROGRESS, MENU */
-const burger=$('#burger'),menu=$('#menu');
-burger.onclick=()=>{const o=menu.classList.toggle('open');burger.setAttribute('aria-expanded',o)};
-$$('#menu a').forEach(a=>a.addEventListener('click',()=>{menu.classList.remove('open');burger.setAttribute('aria-expanded',false)}));
-addEventListener('scroll',()=>{$('#progress').style.width=scrollY/Math.max(1,document.documentElement.scrollHeight-innerHeight)*100+'%'},{passive:true});
-
-/* RESUME: a click saves the PDF straight into the visitor's Downloads folder,
-   online (fetch) and also when the site is opened as a local file (embedded copy) */
-const saveBlob=(blob,name)=>{const url=URL.createObjectURL(blob),t=document.createElement('a');t.href=url;t.download=name;document.body.appendChild(t);t.click();t.remove();setTimeout(()=>URL.revokeObjectURL(url),4000)};
-const localResume=()=>new Promise((ok,ko)=>{if(window.RESUME_PDF_B64)return ok();const sc=document.createElement('script');sc.src='../images/resume-data.js';sc.onload=ok;sc.onerror=ko;document.head.appendChild(sc)});
-$$('a[download]').forEach(a=>a.addEventListener('click',async e=>{
-e.preventDefault();const name=a.getAttribute('download')||'Mifolo_Yeo_Resume.pdf';
-try{
-if(location.protocol==='file:'){await localResume();const bin=atob(window.RESUME_PDF_B64),buf=new Uint8Array(bin.length);for(let i=0;i<bin.length;i++)buf[i]=bin.charCodeAt(i);saveBlob(new Blob([buf],{type:'application/pdf'}),name)}
-else{const r=await fetch(a.href);if(!r.ok)throw new Error(r.status);saveBlob(await r.blob(),name)}
-}catch(err){window.open(a.href,'_blank')}}));
-
-/* REVEAL */
-const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;e.target.classList.add('in');io.unobserve(e.target)}),{threshold:.15});
-$$('.rv').forEach(e=>io.observe(e));
-
-/* FALL DETECTION DEMO (fall-detection page only) */
+/* Interactive demo of the fall-detection case study (loaded after site.js) */
 (()=>{const c=$('#fall');if(!c)return;const x=c.getContext('2d'),W=c.width,H=c.height,rng=$('#ang'),aO=$('#aOut'),fO=$('#fOut'),sO=$('#sOut');
 const S={head:[0,-172],neck:[0,-150],lS:[-24,-146],rS:[24,-146],lE:[-34,-110],rE:[34,-110],lW:[-36,-74],rW:[36,-74],lH:[-15,-86],rH:[15,-86],lK:[-16,-44],rK:[16,-44],lA:[-16,0],rA:[16,0]};
 const E=[['neck','lS'],['neck','rS'],['lS','lE'],['lE','lW'],['rS','rE'],['rE','rW'],['lS','lH'],['rS','rH'],['lH','rH'],['lH','lK'],['lK','lA'],['rH','rK'],['rK','rA']];
