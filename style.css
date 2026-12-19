@@ -369,6 +369,7 @@ figure figcaption{margin-top:.8rem;font-size:.8rem;color:var(--soft);line-height
 .cs-next a:hover strong{color:var(--red)}
 .cs-next a.nx{text-align:right;margin-left:auto}
 .case-page footer .foot nav{display:flex;gap:1.6rem}
+.case-page footer .foot nav a{padding:.7rem 0}
 .case-page footer a:hover{color:var(--red)}
 /* dark case study (Incident Desk) */
 .cs.t-ink{color:#f4f2ec}
@@ -458,7 +459,7 @@ footer{border-top:1px solid var(--line);padding:2rem 0;font:600 .7rem/1.5 var(--
  .back{margin-bottom:3rem}
  .group-head{margin-top:4rem}
  form{padding:1.5rem}
- #burger{display:block;position:relative;z-index:850}
+ #burger{display:block;position:relative;z-index:850;min-width:44px;min-height:44px;margin:-8px -12px -8px 0}
  #menu{position:fixed;top:0;right:-100%;width:min(80vw,320px);height:100vh;flex-direction:column;justify-content:center;align-items:flex-start;gap:1.8rem;padding:2.4rem;background:var(--paper);border-left:1px solid var(--line);transition:right .5s cubic-bezier(.8,0,.2,1)}
  #menu.open{right:0}
  #menu .cv{margin-left:0}
@@ -483,6 +484,12 @@ footer{border-top:1px solid var(--line);padding:2rem 0;font:600 .7rem/1.5 var(--
  .art-bars{gap:.5rem}
  .art-bars i{width:9px}
  .art-phones img{width:100px}
+ .art-roles{width:calc(100% - 24px);margin-right:24px}
+ .art-roles span:nth-child(2){transform:translateX(12px)}
+ .art-roles span:nth-child(3){transform:translateX(24px)}
+ .art-flow{flex-wrap:nowrap;gap:.4rem}
+ .art-flow b{padding:.8rem .6rem;font-size:.62rem;letter-spacing:.04em;white-space:nowrap}
+ .art-flow i{width:18px;flex:none}
  .panels>div{padding:1.6rem 1.4rem 1.9rem}
  .cs-next a{max-width:100%}
 }
