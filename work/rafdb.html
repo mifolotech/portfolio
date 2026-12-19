@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>RAF-DB emotion recognition | Case study | Mifolo Yéo</title>
+<meta name="description" content="The same seven emotions, but on colour photos taken &quot;in the wild&quot;: all ages, head poses, lighting, glasses and hands in front of the face.">
+<meta name="theme-color" content="#f4f2ec">
+<link rel="icon" href="../images/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../images/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="../images/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Syne:wght@800&family=Inter+Tight:wght@500;600;700&family=JetBrains+Mono:wght@500;600;700&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<link rel="stylesheet" href="../style.css">
+<noscript><style>.rv{opacity:1!important;transform:none!important}.pair i{transform:none!important}</style></noscript>
+</head>
+<body class="case-page">
+
+<div id="progress"></div>
+
+<header id="nav">
+  <a href="../index.html#home" class="logo" aria-label="Home"><span>M</span>ifolo<span>.</span></a>
+  <nav>
+    <ul id="menu">
+      <li><a href="../index.html#about">About</a></li>
+      <li><a href="../index.html#projects" class="active">Projects</a></li>
+      <li><a href="../index.html#impact">Leadership</a></li>
+      <li><a href="../index.html#contact">Contact</a></li>
+      <li class="cv"><a href="../images/CV_Mifolo_YEO.pdf" download="Mifolo_Yeo_Resume.pdf" type="application/pdf">Download Resume</a></li>
+    </ul>
+    <a href="../index.html#contact" class="nav-cta">Let's talk <span class="arr">↗</span></a>
+    <button id="burger" aria-label="Open menu" aria-expanded="false"><i class="fa-solid fa-bars"></i></button>
+  </nav>
+</header>
+
+<main class="cs t-sand">
+  <section class="cs-hero">
+    <div class="wrap">
+      <a href="../index.html#rafdb" class="link back"><span class="arr">←</span> All projects</a>
+      <p class="cs-kicker"><b>03</b> / Computer vision in the wild</p>
+      <h1>RAF-DB emotions</h1>
+      <p class="cs-lede">The same seven emotions, but on colour photos taken "in the wild": all ages, head poses, lighting, glasses and hands in front of the face.</p>
+      <ul class="labels" aria-label="Project labels"><li class="key">Course project, Machine Learning</li><li>Solo</li><li>Oct – Nov 2026</li><li>Public benchmark</li></ul>
+      <div class="cs-cta">
+        <a href="https://github.com/mifolotech/rafdb-emotion-recognition" target="_blank" rel="noopener noreferrer" class="btn dark"><i class="fa-brands fa-github"></i> Open GitHub <span class="arr">↗</span></a>
+        <a href="https://colab.research.google.com/github/mifolotech/rafdb-emotion-recognition/blob/main/RAFDB_Emotion_Recognition.ipynb" target="_blank" rel="noopener" class="link">Open in Colab <span class="arr">↗</span></a>
+      </div>
+      <div class="metrics"><div><b>83.95%</b><span>test accuracy</span></div><div><b>0.765</b><span>macro F1-score</span></div><div><b>3,065</b><span>test images</span></div></div>
+    </div>
+  </section>
+
+  <section class="cs-figure" aria-label="Figure">
+    <div class="wrap">
+      <figure class="chart rv">
+        <p class="chart-title">F1-score per emotion, both models</p>
+        <div class="legend"><span class="k raf">RAF-DB · EfficientNet-B2</span><span class="k fer">FER2013 · ResNet50V2</span></div>
+        <div class="bars" role="table" aria-label="F1-score per emotion on each test set">
+          <div class="bar-row" role="row"><span role="rowheader">Happy</span><div class="pair" role="cell"><i class="raf" style="--v:.931"></i><i class="fer" style="--v:.886"></i></div><b role="cell">0.93<small>0.89</small></b></div>
+          <div class="bar-row" role="row"><span role="rowheader">Surprise</span><div class="pair" role="cell"><i class="raf" style="--v:.841"></i><i class="fer" style="--v:.807"></i></div><b role="cell">0.84<small>0.81</small></b></div>
+          <div class="bar-row" role="row"><span role="rowheader">Neutral</span><div class="pair" role="cell"><i class="raf" style="--v:.811"></i><i class="fer" style="--v:.649"></i></div><b role="cell">0.81<small>0.65</small></b></div>
+          <div class="bar-row" role="row"><span role="rowheader">Sad</span><div class="pair" role="cell"><i class="raf" style="--v:.807"></i><i class="fer" style="--v:.582"></i></div><b role="cell">0.81<small>0.58</small></b></div>
+          <div class="bar-row" role="row"><span role="rowheader">Angry</span><div class="pair" role="cell"><i class="raf" style="--v:.746"></i><i class="fer" style="--v:.610"></i></div><b role="cell">0.75<small>0.61</small></b></div>
+          <div class="bar-row" role="row"><span role="rowheader">Fear</span><div class="pair" role="cell"><i class="raf" style="--v:.658"></i><i class="fer" style="--v:.537"></i></div><b role="cell">0.66<small>0.54</small></b></div>
+          <div class="bar-row" role="row"><span role="rowheader">Disgust</span><div class="pair" role="cell"><i class="raf" style="--v:.561"></i><i class="fer" style="--v:.620"></i></div><b role="cell">0.56<small>0.62</small></b></div>
+        </div>
+        <figcaption>Each model on its own official test set (results.json in each repository). Richer data helps most emotions, but not Disgust, the rarest class in RAF-DB.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="cs-panels" aria-label="Case study details">
+    <div class="wrap">
+      <div class="panels rv">
+        <div><h2>Problem</h2><p>The same 7 emotions as FER2013, but on real-world colour photos with every kind of age, pose, lighting and occlusion.</p></div>
+        <div><h2>Approach</h2><p>An EfficientNet-B2 (7.7M parameters, PyTorch + timm) fine-tuned end to end with two learning rates, stochastic depth, label smoothing, a class-balanced loss, EMA and early stopping.</p></div>
+        <div><h2>Result</h2><p>83.95% accuracy on the 3,065 official test images. Reported honestly: the extra regularisation did not beat my simpler first version (84.08%); it only stopped the validation loss from rising.</p></div>
+        <div><h2>Limits</h2><p>A 16-point gap between training and validation accuracy remains; Disgust is the weakest class; aligned faces only.</p></div>
+        <div><h2>Stack</h2><p>Python · PyTorch · timm · EfficientNet-B2 · Albumentations · scikit-learn · Google Colab</p></div>
+      </div>
+    </div>
+  </section>
+
+  <div class="cs-next" role="navigation" aria-label="Other projects">
+    <div class="wrap">
+      <a href="fer2013.html"><span>← Previous project</span><strong>FER2013 emotion recognition</strong></a>
+      <a href="tracewatch.html" class="nx"><span>Next project →</span><strong>TraceWatch</strong></a>
+    </div>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <p>© 2026 Mifolo Yéo</p>
+    <nav aria-label="Elsewhere"><a href="https://github.com/mifolotech" target="_blank" rel="noopener">GitHub</a><a href="https://linkedin.com/in/mifolo-yeo-87493a399" target="_blank" rel="noopener">LinkedIn</a></nav>
+    <a href="../index.html#contact" class="link">Start a conversation <span class="arr">↗</span></a>
+  </div>
+</footer>
+
+<script src="case.js"></script>
+</body>
+</html>

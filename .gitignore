@@ -1,0 +1,5 @@
+# Old versions, kept locally only: never published
+_backup_*/
+.vercel/
+.env*
+.DS_Store

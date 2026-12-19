@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Incident Desk | Case study | Mifolo Yéo</title>
+<meta name="description" content="A secure incident-management app: one place for a team to report and follow security incidents, where each person sees and does only what their role allows.">
+<meta name="theme-color" content="#f4f2ec">
+<link rel="icon" href="../images/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../images/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="../images/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Syne:wght@800&family=Inter+Tight:wght@500;600;700&family=JetBrains+Mono:wght@500;600;700&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<link rel="stylesheet" href="../style.css">
+<noscript><style>.rv{opacity:1!important;transform:none!important}.pair i{transform:none!important}</style></noscript>
+</head>
+<body class="case-page">
+
+<div id="progress"></div>
+
+<header id="nav">
+  <a href="../index.html#home" class="logo" aria-label="Home"><span>M</span>ifolo<span>.</span></a>
+  <nav>
+    <ul id="menu">
+      <li><a href="../index.html#about">About</a></li>
+      <li><a href="../index.html#projects" class="active">Projects</a></li>
+      <li><a href="../index.html#impact">Leadership</a></li>
+      <li><a href="../index.html#contact">Contact</a></li>
+      <li class="cv"><a href="../images/CV_Mifolo_YEO.pdf" download="Mifolo_Yeo_Resume.pdf" type="application/pdf">Download Resume</a></li>
+    </ul>
+    <a href="../index.html#contact" class="nav-cta">Let's talk <span class="arr">↗</span></a>
+    <button id="burger" aria-label="Open menu" aria-expanded="false"><i class="fa-solid fa-bars"></i></button>
+  </nav>
+</header>
+
+<main class="cs t-ink">
+  <section class="cs-hero">
+    <div class="wrap">
+      <a href="../index.html#incident-desk" class="link back"><span class="arr">←</span> All projects</a>
+      <p class="cs-kicker"><b>05</b> / Application security</p>
+      <h1>Incident Desk</h1>
+      <p class="cs-lede">A secure incident-management app: one place for a team to report and follow security incidents, where each person sees and does only what their role allows.</p>
+      <ul class="labels" aria-label="Project labels"><li class="key">Course project, Application Security</li><li>Solo</li><li>Oct – Nov 2026</li><li>Live, restricted access</li></ul>
+      <div class="cs-cta">
+        <a href="https://incident.mifoloyeo.site/incidents/" target="_blank" rel="noopener noreferrer" class="btn dark"><i class="fa-solid fa-lock"></i> Open Incident Desk <span class="arr">↗</span></a>
+      </div>
+      <div class="metrics"><div><b>3</b><span>roles enforced server-side</span></div><div><b>11</b><span>audited event types</span></div><div><b>152</b><span>automated tests</span></div></div>
+    </div>
+  </section>
+
+  <section class="cs-figure" aria-label="Figure">
+    <div class="wrap">
+      <figure class="matrix-figure rv">
+        <p class="chart-title">Who can do what</p>
+        <div class="table-scroll">
+          <table class="matrix">
+            <caption class="sr">Access matrix of Incident Desk by role</caption>
+            <thead><tr><th scope="col">Action</th><th scope="col">Reporter</th><th scope="col">Analyst</th><th scope="col">Admin</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">Report an incident</th><td class="yes">Yes</td><td class="yes">Yes</td><td class="yes">Yes</td></tr>
+              <tr><th scope="row">See incidents</th><td>Own</td><td>Assigned</td><td class="yes">All</td></tr>
+              <tr><th scope="row">Change status</th><td class="no">No</td><td>Assigned</td><td class="yes">Yes</td></tr>
+              <tr><th scope="row">Comment</th><td>Own</td><td>Assigned</td><td class="yes">Yes</td></tr>
+              <tr><th scope="row">Edit, delete, assign</th><td class="no">No</td><td class="no">No</td><td class="yes">Yes</td></tr>
+              <tr><th scope="row">Read the audit log</th><td class="no">No</td><td class="no">No</td><td class="yes">Yes</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <figcaption>Denied actions return 403 or 404 and are recorded in the audit log. Five failed sign-ins lock the username for 15 minutes.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="cs-panels" aria-label="Case study details">
+    <div class="wrap">
+      <div class="panels rv">
+        <div><h2>Problem</h2><p>Give a team one place to report and follow security incidents, where each person sees and does only what their role allows.</p></div>
+        <div><h2>Approach</h2><p>Django and PostgreSQL, deployed on Vercel. Three roles (reporter, analyst, administrator) enforced on the server with Django permissions and per-incident scoping; a status workflow that only accepts allowed transitions; an append-only audit log; database-backed brute-force protection on sign-in; CSRF on every form and a strict Content Security Policy.</p></div>
+        <div><h2>Result</h2><p>Every change goes through a branch, a pull request and automated tests on SQLite and PostgreSQL before it is merged and deployed. The application is live at incident.mifoloyeo.site.</p></div>
+        <div><h2>Access</h2><p>Access restricted to authorised accounts. Accounts are created by the administrator; there is no public registration.</p></div>
+        <div><h2>Stack</h2><p>Python · Django · PostgreSQL · Vercel · GitHub Actions</p></div>
+      </div>
+    </div>
+  </section>
+
+  <div class="cs-next" role="navigation" aria-label="Other projects">
+    <div class="wrap">
+      <a href="tracewatch.html"><span>← Previous project</span><strong>TraceWatch</strong></a>
+      <a href="classroom-manager.html" class="nx"><span>Next project →</span><strong>Classroom manager for Android</strong></a>
+    </div>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <p>© 2026 Mifolo Yéo</p>
+    <nav aria-label="Elsewhere"><a href="https://github.com/mifolotech" target="_blank" rel="noopener">GitHub</a><a href="https://linkedin.com/in/mifolo-yeo-87493a399" target="_blank" rel="noopener">LinkedIn</a></nav>
+    <a href="../index.html#contact" class="link">Start a conversation <span class="arr">↗</span></a>
+  </div>
+</footer>
+
+<script src="case.js"></script>
+</body>
+</html>
