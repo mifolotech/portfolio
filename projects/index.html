@@ -4,9 +4,9 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Projects | Mifolo Yéo</title>
-<meta name="description" content="Projects by Mifolo Yéo: privacy-preserving fall detection, facial emotion recognition, traceable LLM agents, secure web and Android apps.">
+<meta name="description" content="Projects by Mifolo Yéo: privacy-preserving fall detection, facial emotion recognition, driver drowsiness detection, traceable LLM agents, secure web and Android apps.">
 <meta property="og:title" content="Projects | Mifolo Yéo">
-<meta property="og:description" content="Projects by Mifolo Yéo: privacy-preserving fall detection, facial emotion recognition, traceable LLM agents, secure web and Android apps.">
+<meta property="og:description" content="Projects by Mifolo Yéo: privacy-preserving fall detection, facial emotion recognition, driver drowsiness detection, traceable LLM agents, secure web and Android apps.">
 <meta property="og:image" content="https://www.mifoloyeo.site/images/Mifolo_Picture.jpeg">
 <meta property="og:image:alt" content="Portrait of Mifolo Yéo">
 <meta property="og:url" content="https://www.mifoloyeo.site/projects">
@@ -89,9 +89,40 @@
         </div>
       </article>
 
-      <!-- 02 FER2013 -->
+      <!-- 02 DRIVER DROWSINESS -->
+      <article class="work-card t-sage rv" id="driver-drowsiness">
+        <div class="wc-top"><span class="wc-n">02</span><a href="/work/driver-drowsiness" class="link">Case study <span class="arr">↗</span></a></div>
+        <a href="/work/driver-drowsiness" class="wc-art" tabindex="-1" aria-hidden="true">
+          <svg class="art-eye" viewBox="0 0 280 210">
+            <defs><clipPath id="eye-clip"><path d="M60 105Q140 45 220 105Q140 165 60 105Z"/></clipPath></defs>
+            <g clip-path="url(#eye-clip)">
+              <circle class="iris" cx="140" cy="105" r="24"/>
+              <circle class="pupil" cx="140" cy="105" r="9"/>
+              <g class="lid"><rect x="50" y="20" width="180" height="88"/><path d="M50 105Q140 125 230 105"/></g>
+            </g>
+            <path class="shape" d="M60 105Q140 45 220 105Q140 165 60 105Z"/>
+            <g class="frames">
+              <rect x="37" y="168" width="10" height="10" style="--i:0"/><rect x="51" y="168" width="10" height="10" style="--i:1"/><rect x="65" y="168" width="10" height="10" style="--i:2"/><rect x="79" y="168" width="10" height="10" style="--i:3"/><rect x="93" y="168" width="10" height="10" style="--i:4"/><rect x="107" y="168" width="10" height="10" style="--i:5"/><rect x="121" y="168" width="10" height="10" style="--i:6"/><rect x="135" y="168" width="10" height="10" style="--i:7"/><rect x="149" y="168" width="10" height="10" style="--i:8"/><rect x="163" y="168" width="10" height="10" style="--i:9"/><rect x="177" y="168" width="10" height="10" style="--i:10"/><rect x="191" y="168" width="10" height="10" style="--i:11"/><rect x="205" y="168" width="10" height="10" style="--i:12"/><rect x="219" y="168" width="10" height="10" style="--i:13"/><rect x="233" y="168" width="10" height="10" style="--i:14"/>
+            </g>
+            <text class="t0" x="270" y="30" text-anchor="end">eyes open · monitoring</text>
+            <text class="t1" x="270" y="30" text-anchor="end">closed 1.5 s · alarm</text>
+          </svg>
+          <span class="art-tag">Closed eyes caught 99.2%</span>
+        </a>
+        <div class="wc-body">
+          <p class="wc-cat">Real-time computer vision</p>
+          <h4><a href="/work/driver-drowsiness">Driver drowsiness</a></h4>
+          <p class="wc-desc">Watches a driver's eyes and sounds an alarm when they stay closed for about 1.5 s, using a CNN I designed and trained from scratch.</p>
+          <div class="wc-foot">
+            <div><p class="wc-stack">PyTorch · MediaPipe · OpenCV</p><p class="wc-res">121 of 122 closed eyes caught on 303 hand-labeled frames, vs 115 for EAR</p></div>
+            <div class="wc-links"><a href="https://github.com/mifolotech/driver-drowsiness-detection" target="_blank" rel="noopener" class="link">GitHub <span class="arr">↗</span></a></div>
+          </div>
+        </div>
+      </article>
+
+      <!-- 03 FER2013 -->
       <article class="work-card t-stone rv" id="fer2013">
-        <div class="wc-top"><span class="wc-n">02</span><a href="/work/fer2013" class="link">Case study <span class="arr">↗</span></a></div>
+        <div class="wc-top"><span class="wc-n">03</span><a href="/work/fer2013" class="link">Case study <span class="arr">↗</span></a></div>
         <a href="/work/fer2013" class="wc-art" tabindex="-1" aria-hidden="true">
           <span class="art-photo"><img src="../images/projects/fer2013-predictions.jpg" alt="" loading="lazy" width="1400" height="580"></span>
           <span class="art-tag">test acc 0.693</span>
@@ -110,9 +141,9 @@
         </div>
       </article>
 
-      <!-- 03 RAF-DB -->
+      <!-- 04 RAF-DB -->
       <article class="work-card t-sand rv" id="rafdb">
-        <div class="wc-top"><span class="wc-n">03</span><a href="/work/rafdb" class="link">Case study <span class="arr">↗</span></a></div>
+        <div class="wc-top"><span class="wc-n">04</span><a href="/work/rafdb" class="link">Case study <span class="arr">↗</span></a></div>
         <a href="/work/rafdb" class="wc-art" tabindex="-1" aria-hidden="true">
           <span class="art-bars">
             <span><i style="--v:.931"></i><i class="g" style="--v:.886"></i><small>Hap</small></span>
@@ -139,9 +170,9 @@
         </div>
       </article>
 
-      <!-- 04 TRACEWATCH -->
+      <!-- 05 TRACEWATCH -->
       <article class="work-card t-sage rv" id="tracewatch">
-        <div class="wc-top"><span class="wc-n">04</span><a href="/work/tracewatch" class="link">Case study <span class="arr">↗</span></a></div>
+        <div class="wc-top"><span class="wc-n">05</span><a href="/work/tracewatch" class="link">Case study <span class="arr">↗</span></a></div>
         <a href="/work/tracewatch" class="wc-art" tabindex="-1" aria-hidden="true">
           <span class="art-flow"><b>Source</b><i></i><b class="on">LLM claim</b><i></i><b>Quote ✓</b></span>
           <span class="art-tag">144 / 146 quotes verified</span>
@@ -161,9 +192,9 @@
     <div class="group-head rv"><span class="idx">2.2</span><h3>Software development</h3><p>I am finishing a degree in software engineering, so I also build complete applications, from the data model to the screen.</p></div>
 
     <div class="work-grid">
-      <!-- 05 INCIDENT DESK (private app: the link leads to its sign-in page) -->
+      <!-- 06 INCIDENT DESK (private app: the link leads to its sign-in page) -->
       <article class="work-card t-ink rv" id="incident-desk">
-        <div class="wc-top"><span class="wc-n">05</span><a href="/work/incident-desk" class="link">Case study <span class="arr">↗</span></a></div>
+        <div class="wc-top"><span class="wc-n">06</span><a href="/work/incident-desk" class="link">Case study <span class="arr">↗</span></a></div>
         <a href="/work/incident-desk" class="wc-art" tabindex="-1" aria-hidden="true">
           <span class="art-roles">
             <span>Reporter <b>own</b></span>
@@ -183,9 +214,9 @@
         </div>
       </article>
 
-      <!-- 06 CLASSROOM MANAGER -->
+      <!-- 07 CLASSROOM MANAGER -->
       <article class="work-card t-blush rv" id="classroom-manager">
-        <div class="wc-top"><span class="wc-n">06</span><a href="/work/classroom-manager" class="link">Case study <span class="arr">↗</span></a></div>
+        <div class="wc-top"><span class="wc-n">07</span><a href="/work/classroom-manager" class="link">Case study <span class="arr">↗</span></a></div>
         <a href="/work/classroom-manager" class="wc-art" tabindex="-1" aria-hidden="true">
           <span class="art-phones">
             <img src="../images/projects/classroom-role.jpg" alt="" loading="lazy" width="480" height="1067">

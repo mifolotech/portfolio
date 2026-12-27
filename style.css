@@ -327,6 +327,21 @@ figure figcaption{margin-top:.8rem;font-size:.8rem;color:var(--soft);line-height
 .work-card:hover .art-fall path,.work-card:hover .art-fall circle{stroke:var(--red)}
 .work-card:hover .art-fall .t0{opacity:0}
 .work-card:hover .art-fall .t1{opacity:1;transition-delay:.6s}
+.art-eye{width:min(100%,380px);height:auto;overflow:visible}
+.art-eye .shape{fill:none;stroke:var(--ink);stroke-width:3.2;stroke-linejoin:round;transition:stroke .4s}
+.art-eye .iris{fill:none;stroke:var(--ink);stroke-width:3.2}
+.art-eye .pupil{fill:var(--ink)}
+.art-eye .lid{transform:translateY(-62px);transition:transform .5s cubic-bezier(.5,0,.3,1)}
+.art-eye .lid rect{fill:var(--tint)}
+.art-eye .lid path{fill:none;stroke:var(--ink);stroke-width:3.2;stroke-linecap:round;transition:stroke .4s}
+.art-eye .frames rect{fill:var(--ink);opacity:.18;transition:fill .2s,opacity .2s}
+.art-eye text{font:600 10.5px var(--mono);letter-spacing:.06em;text-transform:uppercase;fill:var(--mut);transition:opacity .4s}
+.art-eye .t1{opacity:0;fill:var(--red)}
+.work-card:hover .art-eye .lid{transform:translateY(0)}
+.work-card:hover .art-eye .shape,.work-card:hover .art-eye .lid path{stroke:var(--red)}
+.work-card:hover .art-eye .frames rect{fill:var(--red);opacity:1;transition-delay:calc(.3s + var(--i)*45ms)}
+.work-card:hover .art-eye .t0{opacity:0}
+.work-card:hover .art-eye .t1{opacity:1;transition-delay:1s}
 .art-photo{display:block;width:min(100%,440px);background:#fff;padding:.55rem;border:1px solid rgba(20,20,22,.18);transform:rotate(-1.5deg);transition:transform .6s cubic-bezier(.2,.8,.2,1)}
 .art-photo img{width:100%;height:250px;object-fit:cover;object-position:center top}
 .work-card:hover .art-photo{transform:rotate(0) scale(1.02)}
